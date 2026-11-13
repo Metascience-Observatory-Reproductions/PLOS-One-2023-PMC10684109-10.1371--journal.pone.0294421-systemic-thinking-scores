@@ -1,0 +1,388 @@
+Sample No.,Major,Gender,unnamed,Teacher,Experience,Age,Pre-assessment,Post-assessment
+1,Mechanical,Male,1,1#,6.4,20.0,2.94,3.63
+2,Mechanical,Male,1,1#,6.4,19.6,2.77,3.47
+3,Mechanical,Male,1,1#,6.4,20.6,2.77,3.42
+4,Mechanical,Male,1,1#,6.4,20.5,2.79,3.52
+5,Mechanical,Male,1,1#,6.4,21.2,2.76,3.46
+6,Mechanical,Male,1,1#,6.4,21.0,2.54,3.15
+7,Mechanical,Male,1,1#,6.4,21.1,2.75,3.35
+8,Mechanical,Male,1,1#,6.4,20.1,2.69,3.35
+9,Mechanical,Female,2,1#,6.4,19.9,2.7,3.26
+10,Mechanical,Male,1,1#,6.4,19.8,3.08,3.81
+11,Mechanical,Male,1,1#,6.4,20.8,2.54,3.17
+12,Mechanical,Male,1,1#,6.4,22.1,2.64,3.27
+13,Mechanical,Female,2,1#,6.4,20.9,2.57,3.21
+14,Mechanical,Male,1,1#,6.4,20.0,2.43,3.1
+15,Mechanical,Male,1,1#,6.4,21.0,2.67,3.34
+16,Mechanical,Male,1,1#,6.4,19.8,2.68,3.32
+17,Mechanical,Male,1,1#,6.4,19.7,3.03,3.77
+18,Mechanical,Male,1,1#,6.4,20.9,2.68,3.33
+19,Mechanical,Male,1,1#,6.4,20.0,2.59,3.12
+20,Mechanical,Male,1,1#,6.4,20.7,3.09,3.79
+21,Mechanical,Female ,2,1#,6.4,21.3,2.94,3.7
+22,Mechanical,Male,1,1#,6.4,20.7,2.7,3.33
+23,Mechanical,Male,1,1#,6.4,21.0,2.42,3.01
+24,Mechanical,Male,1,1#,6.4,19.6,2.7,3.28
+25,Mechanical,Male,1,1#,6.4,20.9,2.71,3.35
+26,Mechanical,Male,1,2#,3.3,21.8,2.78,3.46
+27,Mechanical,Male,1,2#,3.3,20.8,2.75,3.32
+28,Mechanical,Male,1,2#,3.3,19.6,2.82,3.5
+29,Mechanical,Female ,2,2#,3.3,20.4,2.84,3.49
+30,Mechanical,Male,1,2#,3.3,20.2,2.54,3.08
+31,Mechanical,Female ,2,2#,3.3,20.7,2.56,3.15
+32,Mechanical,Male,1,2#,3.3,20.7,2.68,3.2
+33,Mechanical,Male,1,2#,3.3,20.7,2.53,3.26
+34,Mechanical,Male,1,2#,3.3,20.3,2.74,3.31
+35,Mechanical,Male,1,2#,3.3,20.1,2.79,3.39
+36,Mechanical,Male,1,2#,3.3,20.2,3.0,3.63
+37,Mechanical,Male,1,2#,3.3,21.0,2.74,3.28
+38,Mechanical,Male,1,2#,3.3,19.4,2.99,3.7
+39,Mechanical,Male,1,2#,3.3,20.4,2.6,3.12
+40,Mechanical,Male,1,2#,3.3,20.7,2.93,3.62
+41,Mechanical,Male,1,2#,3.3,20.1,2.79,3.48
+42,Mechanical,Male,1,2#,3.3,20.8,2.74,3.38
+43,Mechanical,Male,1,2#,3.3,20.5,2.79,3.44
+44,Mechanical,Male,1,2#,3.3,19.9,2.45,3.0
+45,Mechanical,Male,1,2#,3.3,20.6,2.8,3.37
+46,Mechanical,Male,1,2#,3.3,20.3,3.08,3.79
+47,Mechanical,Male,1,2#,3.3,20.3,2.72,3.41
+48,Mechanical,Male,1,2#,3.3,20.1,2.68,3.4
+49,Mechanical,Female ,2,2#,3.3,20.5,2.62,3.21
+50,Mechanical,Male,1,2#,3.3,19.4,2.82,3.38
+51,Mechanical,Male,1,3#,7.9,20.3,2.79,3.45
+52,Mechanical,Male,1,3#,7.9,20.2,2.82,3.5
+53,Mechanical,Male,1,3#,7.9,20.0,2.69,3.3
+54,Mechanical,Male,1,3#,7.9,20.9,2.75,3.33
+55,Mechanical,Female ,2,3#,7.9,20.1,3.06,3.9
+56,Mechanical,Male,1,3#,7.9,20.8,2.98,3.83
+57,Mechanical,Male,1,3#,7.9,21.1,3.23,3.95
+58,Mechanical,Male,1,3#,7.9,20.4,2.88,3.47
+59,Mechanical,Male,1,3#,7.9,20.7,2.98,3.64
+60,Mechanical,Male,1,3#,7.9,20.9,2.4,2.97
+61,Mechanical,Male,1,3#,7.9,20.5,2.62,3.24
+62,Mechanical,Male,1,3#,7.9,20.8,2.72,3.32
+63,Mechanical,Male,1,3#,7.9,19.8,2.8,3.5
+64,Mechanical,Male,1,3#,7.9,21.2,2.38,2.97
+65,Mechanical,Male,1,3#,7.9,19.9,2.82,3.51
+66,Mechanical,Male,1,3#,7.9,19.4,2.52,3.09
+67,Mechanical,Male,1,3#,7.9,21.3,2.72,3.41
+68,Mechanical,Male,1,3#,7.9,20.5,2.85,3.55
+69,Mechanical,Male,1,3#,7.9,20.8,2.7,3.47
+70,Mechanical,Male,1,3#,7.9,20.3,2.92,3.66
+71,Mechanical,Male,1,3#,7.9,19.9,2.9,3.64
+72,Mechanical,Male,1,3#,7.9,18.7,2.62,3.23
+73,Mechanical,Male,1,3#,7.9,20.9,2.86,3.45
+74,Mechanical,Male,1,3#,7.9,20.3,2.57,3.15
+75,Mechanical,Male,1,3#,7.9,20.4,2.51,3.06
+76,Mechanical,Male,1,4#,7.2,20.7,2.96,3.62
+77,Mechanical,Male,1,4#,7.2,19.7,2.72,3.39
+78,Mechanical,Male,1,4#,7.2,20.1,2.77,3.38
+79,Mechanical,Male,1,4#,7.2,21.2,2.98,3.62
+80,Mechanical,Male,1,4#,7.2,20.9,2.89,3.54
+81,Mechanical,Male,1,4#,7.2,19.7,2.83,3.48
+82,Mechanical,Male,1,4#,7.2,19.2,2.98,3.7
+83,Mechanical,Male,1,4#,7.2,20.2,2.98,3.62
+84,Mechanical,Male,1,4#,7.2,20.6,2.78,3.45
+85,Mechanical,Male,1,4#,7.2,21.1,2.61,3.22
+86,Mechanical,Female ,2,4#,7.2,20.6,2.56,3.23
+87,Mechanical,Male,1,4#,7.2,19.8,3.0,3.69
+88,Mechanical,Male,1,4#,7.2,20.7,2.43,2.99
+89,Mechanical,Female ,2,4#,7.2,19.8,2.79,3.38
+90,Mechanical,Male,1,4#,7.2,19.9,2.41,2.9
+91,Mechanical,Male,1,4#,7.2,20.1,2.95,3.65
+92,Mechanical,Male,1,4#,7.2,19.8,2.94,3.61
+93,Mechanical,Male,1,4#,7.2,20.3,2.73,3.39
+94,Mechanical,Male,1,4#,7.2,20.0,2.77,3.37
+95,Mechanical,Male,1,4#,7.2,20.3,2.97,3.77
+96,Mechanical,Male,1,4#,7.2,20.2,2.87,3.54
+97,Mechanical,Male,1,4#,7.2,20.3,2.26,2.84
+98,Mechanical,Female ,2,4#,7.2,20.2,3.1,3.81
+99,Mechanical,Male,1,4#,7.2,21.2,2.77,3.41
+100,Mechanical,Male,1,4#,7.2,20.9,2.53,3.15
+101,Mechanical,Male,1,5#,8.0,20.5,2.81,3.49
+102,Mechanical,Male,1,5#,8.0,19.6,2.94,3.56
+103,Mechanical,Male,1,5#,8.0,19.5,2.99,3.6
+104,Mechanical,Male,1,5#,8.0,19.3,2.66,3.22
+105,Mechanical,Male,1,5#,8.0,22.0,2.91,3.5
+106,Mechanical,Female ,2,5#,8.0,21.1,2.77,3.42
+107,Mechanical,Male,1,5#,8.0,20.7,2.94,3.6
+108,Mechanical,Male,1,5#,8.0,19.9,2.87,3.52
+109,Mechanical,Male,1,5#,8.0,19.8,2.99,3.61
+110,Mechanical,Male,1,5#,8.0,20.8,2.69,3.36
+111,Mechanical,Male,1,5#,8.0,21.4,2.7,3.35
+112,Mechanical,Male,1,5#,8.0,19.5,2.96,3.64
+113,Mechanical,Female ,2,5#,8.0,20.2,2.28,2.86
+114,Mechanical,Male,1,5#,8.0,20.5,2.68,3.26
+115,Mechanical,Male,1,5#,8.0,19.3,2.47,3.07
+116,Mechanical,Male,1,5#,8.0,21.0,2.65,3.29
+117,Mechanical,Male,1,5#,8.0,20.3,2.86,3.55
+118,Mechanical,Male,1,5#,8.0,21.6,2.95,3.6
+119,Mechanical,Male,1,5#,8.0,20.3,2.53,3.14
+120,Mechanical,Male,1,5#,8.0,20.7,2.67,3.27
+121,Mechanical,Male,1,5#,8.0,19.8,2.81,3.42
+122,Mechanical,Male,1,5#,8.0,20.1,2.75,3.32
+123,Mechanical,Female ,2,5#,8.0,19.8,2.77,3.47
+124,Mechanical,Female ,2,5#,8.0,20.7,2.87,3.49
+125,Mechanical,Female ,2,5#,8.0,21.3,2.57,3.16
+126,Mechanical,Male,1,6#,7.2,20.1,2.77,3.35
+127,Mechanical,Female ,2,6#,7.2,20.8,2.33,2.86
+128,Mechanical,Male,1,6#,7.2,20.2,2.9,3.68
+129,Mechanical,Male,1,6#,7.2,20.6,2.67,3.23
+130,Mechanical,Male,1,6#,7.2,21.2,2.57,3.09
+131,Mechanical,Male,1,6#,7.2,20.6,2.75,3.33
+132,Mechanical,Male,1,6#,7.2,19.9,2.47,3.03
+133,Mechanical,Male,1,6#,7.2,20.0,2.76,3.38
+134,Mechanical,Male,1,6#,7.2,20.4,2.56,3.25
+135,Mechanical,Male,1,6#,7.2,20.4,3.22,3.93
+136,Mechanical,Male,1,6#,7.2,20.0,2.99,3.67
+137,Mechanical,Male,1,6#,7.2,20.6,3.14,3.77
+138,Mechanical,Male,1,6#,7.2,21.2,2.86,3.5
+139,Mechanical,Male,1,6#,7.2,20.4,2.52,3.04
+140,Mechanical,Female ,2,6#,7.2,20.4,2.7,3.33
+141,Mechanical,Male,1,6#,7.2,19.2,2.74,3.43
+142,Mechanical,Female ,2,6#,7.2,20.0,2.88,3.58
+143,Mechanical,Female ,2,6#,7.2,19.7,2.72,3.32
+144,Mechanical,Female ,2,6#,7.2,20.3,3.15,3.78
+145,Mechanical,Male,1,6#,7.2,20.8,2.59,3.27
+146,Mechanical,Male,1,6#,7.2,21.4,2.72,3.47
+147,Mechanical,Male,1,6#,7.2,21.6,2.88,3.56
+148,Mechanical,Male,1,6#,7.2,20.4,2.81,3.41
+149,Mechanical,Male,1,6#,7.2,20.3,2.87,3.61
+150,Mechanical,Male,1,6#,7.2,21.0,2.84,3.47
+151,Mechanical,Male,1,7#,4.4,20.8,2.61,3.19
+152,Mechanical,Male,1,7#,4.4,21.0,2.35,2.94
+153,Mechanical,Male,1,7#,4.4,21.0,3.19,3.85
+154,Mechanical,Male,1,7#,4.4,19.6,2.71,3.24
+155,Mechanical,Male,1,7#,4.4,20.8,2.75,3.42
+156,Mechanical,Female ,2,7#,4.4,20.4,2.84,3.53
+157,Mechanical,Male,1,7#,4.4,20.1,2.77,3.42
+158,Mechanical,Female ,2,7#,4.4,20.1,2.54,3.16
+159,Mechanical,Male,1,7#,4.4,21.3,2.61,3.27
+160,Mechanical,Male,1,7#,4.4,20.0,2.68,3.36
+161,Mechanical,Female ,2,7#,4.4,19.8,3.08,3.76
+162,Mechanical,Male,1,7#,4.4,20.6,2.54,3.17
+163,Mechanical,Male,1,7#,4.4,21.7,2.9,3.59
+164,Mechanical,Male,1,7#,4.4,20.5,2.84,3.47
+165,Mechanical,Male,1,7#,4.4,20.7,2.75,3.33
+166,Mechanical,Male,1,7#,4.4,19.9,2.51,3.13
+167,Mechanical,Female ,2,7#,4.4,21.5,2.71,3.32
+168,Mechanical,Male,1,7#,4.4,20.6,2.73,3.37
+169,Mechanical,Male,1,7#,4.4,20.8,2.48,3.02
+170,Mechanical,Male,1,7#,4.4,19.9,2.86,3.44
+171,Mechanical,Male,1,7#,4.4,21.0,2.57,3.18
+172,Mechanical,Male,1,7#,4.4,20.7,2.74,3.37
+173,Mechanical,Male,1,7#,4.4,19.8,2.76,3.47
+174,Mechanical,Male,1,7#,4.4,20.5,2.53,3.16
+175,Mechanical,Female ,2,7#,4.4,20.2,2.65,3.32
+176,Mechanical,Male,1,8#,7.7,20.6,2.86,3.48
+177,Mechanical,Male,1,8#,7.7,20.4,2.41,2.93
+178,Mechanical,Male,1,8#,7.7,20.4,3.02,3.65
+179,Mechanical,Male,1,8#,7.7,19.9,3.22,4.0
+180,Mechanical,Female ,2,8#,7.7,20.3,2.82,3.63
+181,Mechanical,Male,1,8#,7.7,21.0,2.65,3.31
+182,Mechanical,Male,1,8#,7.7,21.5,2.87,3.5
+183,Mechanical,Male,1,8#,7.7,19.8,2.5,3.13
+184,Mechanical,Male,1,8#,7.7,21.9,3.19,3.86
+185,Mechanical,Female ,2,8#,7.7,21.4,3.01,3.63
+186,Mechanical,Female ,2,8#,7.7,20.6,2.88,3.59
+187,Mechanical,Male,1,8#,7.7,20.3,2.6,3.17
+188,Mechanical,Male,1,8#,7.7,20.1,2.8,3.47
+189,Mechanical,Male,1,8#,7.7,21.0,2.58,3.25
+190,Mechanical,Female ,2,8#,7.7,20.1,2.67,3.31
+191,Mechanical,Male,1,8#,7.7,20.2,2.6,3.25
+192,Mechanical,Male,1,8#,7.7,21.0,2.61,3.13
+193,Mechanical,Male,1,8#,7.7,20.8,2.54,3.16
+194,Mechanical,Female ,2,8#,7.7,21.0,2.62,3.34
+195,Mechanical,Female ,2,8#,7.7,20.8,2.39,2.97
+196,Mechanical,Male,1,8#,7.7,20.3,2.94,3.54
+197,Mechanical,Male,1,8#,7.7,20.2,2.73,3.36
+198,Mechanical,Male,1,8#,7.7,21.0,2.91,3.56
+199,Mechanical,Male,1,8#,7.7,20.1,2.79,3.46
+200,Mechanical,Male,1,8#,7.7,21.2,2.83,3.51
+201,Mechanical,Male,1,8#,7.7,21.0,2.43,3.02
+202,Mechanical,Male,1,8#,7.7,20.7,2.55,3.13
+203,Electrical,Female ,2,9#,5.0,20.5,2.78,3.38
+204,Electrical,Male,1,9#,5.0,20.7,2.69,3.38
+205,Electrical,Male,1,9#,5.0,22.6,2.99,3.74
+206,Electrical,Male,1,9#,5.0,20.4,2.51,3.07
+207,Electrical,Male,1,9#,5.0,19.6,2.86,3.48
+208,Electrical,Female ,2,9#,5.0,21.6,2.89,3.6
+209,Electrical,Male,1,9#,5.0,20.9,2.81,3.37
+210,Electrical,Male,1,9#,5.0,20.1,2.96,3.65
+211,Electrical,Male,1,9#,5.0,22.0,2.91,3.51
+212,Electrical,Male,1,9#,5.0,20.8,2.72,3.3
+213,Electrical,Female ,2,9#,5.0,20.7,2.96,3.57
+214,Electrical,Male,1,9#,5.0,20.0,2.81,3.46
+215,Electrical,Male,1,9#,5.0,19.9,2.85,3.43
+216,Electrical,Male,1,9#,5.0,19.5,2.79,3.35
+217,Electrical,Male,1,9#,5.0,20.3,2.88,3.55
+218,Electrical,Female ,2,9#,5.0,19.9,3.03,3.67
+219,Electrical,Male,1,9#,5.0,20.9,2.79,3.43
+220,Electrical,Male,1,9#,5.0,20.3,2.79,3.39
+221,Electrical,Male,1,9#,5.0,21.5,2.69,3.3
+222,Electrical,Male,1,9#,5.0,21.4,3.15,3.69
+223,Electrical,Female ,2,9#,5.0,20.6,2.72,3.35
+224,Electrical,Male,1,9#,5.0,20.3,2.92,3.67
+225,Electrical,Male,1,9#,5.0,21.2,3.04,3.77
+226,Electrical,Female ,2,10#,7.5,19.8,2.82,3.49
+227,Electrical,Male,1,10#,7.5,20.9,2.96,3.6
+228,Electrical,Male,1,10#,7.5,20.1,3.01,3.69
+229,Electrical,Male,1,10#,7.5,20.3,2.86,3.51
+230,Electrical,Male,1,10#,7.5,20.1,3.0,3.67
+231,Electrical,Male,1,10#,7.5,20.8,2.67,3.21
+232,Electrical,Male,1,10#,7.5,20.0,3.14,3.81
+233,Electrical,Male,1,10#,7.5,19.9,2.69,3.28
+234,Electrical,Male,1,10#,7.5,20.8,3.03,3.67
+235,Electrical,Male,1,10#,7.5,20.3,3.13,3.88
+236,Electrical,Female ,2,10#,7.5,20.7,3.0,3.51
+237,Electrical,Male,1,10#,7.5,20.3,3.05,3.64
+238,Electrical,Male,1,10#,7.5,20.7,2.81,3.44
+239,Electrical,Male,1,10#,7.5,19.0,2.74,3.27
+240,Electrical,Female ,2,10#,7.5,20.8,3.01,3.76
+241,Electrical,Male,1,10#,7.5,21.6,2.95,3.69
+242,Electrical,Male,1,10#,7.5,21.1,2.91,3.46
+243,Electrical,Female ,2,10#,7.5,21.0,2.76,3.48
+244,Electrical,Male,1,10#,7.5,20.4,3.03,3.63
+245,Electrical,Male,1,10#,7.5,20.6,2.59,3.18
+246,Electrical,Male,1,10#,7.5,20.6,2.7,3.35
+247,Electrical,Male,1,10#,7.5,20.6,3.12,3.82
+248,Electrical,Male,1,10#,7.5,20.0,2.9,3.68
+249,Electrical,Female ,2,11#,7.2,20.3,2.73,3.21
+250,Electrical,Male,1,11#,7.2,20.4,2.44,2.98
+251,Electrical,Male,1,11#,7.2,20.2,2.87,3.39
+252,Electrical,Male,1,11#,7.2,21.0,2.95,3.58
+253,Electrical,Male,1,11#,7.2,22.0,3.13,3.77
+254,Electrical,Male,1,11#,7.2,19.7,2.94,3.55
+255,Electrical,Male,1,11#,7.2,20.6,2.71,3.25
+256,Electrical,Male,1,11#,7.2,19.6,2.95,3.61
+257,Electrical,Male,1,11#,7.2,21.3,2.57,3.24
+258,Electrical,Female ,2,11#,7.2,21.3,2.73,3.29
+259,Electrical,Male,1,11#,7.2,19.5,2.77,3.37
+260,Electrical,Male,1,11#,7.2,21.6,2.59,3.22
+261,Electrical,Female ,2,11#,7.2,19.9,2.78,3.46
+262,Electrical,Male,1,11#,7.2,20.6,2.69,3.31
+263,Electrical,Male,1,11#,7.2,21.1,2.79,3.46
+264,Electrical,Male,1,11#,7.2,20.6,2.75,3.41
+265,Electrical,Male,1,11#,7.2,21.9,2.83,3.43
+266,Electrical,Female ,2,11#,7.2,22.1,2.77,3.4
+267,Electrical,Male,1,11#,7.2,20.6,3.16,3.84
+268,Electrical,Male,1,11#,7.2,19.4,3.06,3.68
+269,Electrical,Male,1,11#,7.2,20.3,2.87,3.54
+270,Electrical,Male,1,11#,7.2,20.0,2.59,3.16
+271,Electrical,Female ,2,11#,7.2,20.0,2.56,3.12
+272,Electrical,Male,1,12#,6.2,19.8,2.48,3.04
+273,Electrical,Male,1,12#,6.2,20.5,3.37,4.18
+274,Electrical,Male,1,12#,6.2,21.7,3.07,3.77
+275,Electrical,Male,1,12#,6.2,20.1,2.93,3.59
+276,Electrical,Male,1,12#,6.2,20.3,2.68,3.29
+277,Electrical,Male,1,12#,6.2,21.2,2.65,3.24
+278,Electrical,Male,1,12#,6.2,21.2,3.04,3.67
+279,Electrical,Male,1,12#,6.2,20.8,3.17,3.92
+280,Electrical,Female ,2,12#,6.2,21.1,2.49,3.11
+281,Electrical,Male,1,12#,6.2,21.0,2.83,3.42
+282,Electrical,Female ,2,12#,6.2,20.3,2.79,3.51
+283,Electrical,Male,1,12#,6.2,20.8,2.98,3.63
+284,Electrical,Male,1,12#,6.2,20.3,3.08,3.74
+285,Electrical,Male,1,12#,6.2,20.0,2.85,3.43
+286,Electrical,Male,1,12#,6.2,20.9,3.33,4.01
+287,Electrical,Male,1,12#,6.2,20.5,2.85,3.43
+288,Electrical,Male,1,12#,6.2,20.4,2.96,3.63
+289,Electrical,Male,1,12#,6.2,20.7,2.59,3.24
+290,Electrical,Male,1,12#,6.2,21.1,2.74,3.37
+291,Electrical,Male,1,12#,6.2,20.7,2.62,3.24
+292,Electrical,Female ,2,12#,6.2,20.6,2.91,3.63
+293,Electrical,Male,1,12#,6.2,20.7,3.3,3.86
+294,Electrical,Male,1,12#,6.2,20.5,2.78,3.38
+295,Electrical,Male,1,13#,4.8,20.0,2.96,3.64
+296,Electrical,Male,1,13#,4.8,21.0,2.75,3.4
+297,Electrical,Female ,2,13#,4.8,21.3,2.98,3.56
+298,Electrical,Male,1,13#,4.8,20.2,3.19,3.83
+299,Electrical,Male,1,13#,4.8,21.6,2.88,3.56
+300,Electrical,Male,1,13#,4.8,20.4,2.68,3.27
+301,Electrical,Male,1,13#,4.8,20.4,2.69,3.32
+302,Electrical,Female ,2,13#,4.8,20.0,2.9,3.49
+303,Electrical,Male,1,13#,4.8,20.0,2.93,3.48
+304,Electrical,Female ,2,13#,4.8,19.9,2.68,3.31
+305,Electrical,Male,1,13#,4.8,20.7,2.88,3.58
+306,Electrical,Male,1,13#,4.8,21.4,3.07,3.85
+307,Electrical,Male,1,13#,4.8,20.8,2.91,3.47
+308,Electrical,Male,1,13#,4.8,21.0,2.91,3.48
+309,Electrical,Male,1,13#,4.8,21.3,2.5,2.98
+310,Electrical,Male,1,13#,4.8,19.0,2.74,3.34
+311,Electrical,Female ,2,13#,4.8,20.4,2.63,3.18
+312,Electrical,Male,1,13#,4.8,20.7,2.75,3.43
+313,Electrical,Male,1,13#,4.8,20.9,3.07,3.66
+314,Electrical,Male,1,13#,4.8,19.7,3.3,3.91
+315,Electrical,Male,1,13#,4.8,19.9,3.25,3.98
+316,Electrical,Male,1,13#,4.8,21.0,2.81,3.5
+317,Electrical,Male,1,13#,4.8,20.4,2.86,3.45
+318,Electrical,Male,1,14#,5.7,20.8,3.12,3.73
+319,Electrical,Male,1,14#,5.7,19.9,3.0,3.65
+320,Electrical,Female ,2,14#,5.7,19.5,3.13,3.72
+321,Electrical,Female ,2,14#,5.7,20.9,3.05,3.72
+322,Electrical,Male,1,14#,5.7,21.2,2.55,3.16
+323,Electrical,Male,1,14#,5.7,21.5,2.99,3.67
+324,Electrical,Male,1,14#,5.7,19.6,2.97,3.51
+325,Electrical,Male,1,14#,5.7,19.7,2.76,3.34
+326,Electrical,Male,1,14#,5.7,19.6,2.77,3.36
+327,Electrical,Female ,2,14#,5.7,20.5,3.06,3.85
+328,Electrical,Female ,2,14#,5.7,20.1,2.69,3.33
+329,Electrical,Male,1,14#,5.7,21.3,2.64,3.22
+330,Electrical,Male,1,14#,5.7,19.6,2.87,3.58
+331,Electrical,Male,1,14#,5.7,19.5,3.36,4.03
+332,Electrical,Male,1,14#,5.7,20.6,2.92,3.54
+333,Electrical,Male,1,14#,5.7,21.2,2.89,3.61
+334,Electrical,Male,1,14#,5.7,20.0,2.64,3.3
+335,Electrical,Male,1,14#,5.7,19.8,3.2,3.95
+336,Electrical,Male,1,14#,5.7,20.4,2.89,3.56
+337,Electrical,Male,1,14#,5.7,19.5,3.03,3.66
+338,Electrical,Male,1,14#,5.7,20.5,2.66,3.29
+339,Electrical,Male,1,14#,5.7,21.0,3.11,3.74
+340,Electrical,Male,1,14#,5.7,20.6,2.95,3.63
+341,Electrical,Male,1,15#,7.4,19.4,2.64,3.24
+342,Electrical,Female ,2,15#,7.4,20.2,2.85,3.54
+343,Electrical,Male,1,15#,7.4,20.3,2.82,3.42
+344,Electrical,Male,1,15#,7.4,21.6,2.89,3.56
+345,Electrical,Female ,2,15#,7.4,21.0,2.81,3.47
+346,Electrical,Male,1,15#,7.4,20.5,2.89,3.48
+347,Electrical,Male,1,15#,7.4,21.3,2.67,3.27
+348,Electrical,Male,1,15#,7.4,19.9,2.75,3.45
+349,Electrical,Male,1,15#,7.4,20.3,3.04,3.72
+350,Electrical,Male,1,15#,7.4,21.3,3.27,3.97
+351,Electrical,Male,1,15#,7.4,21.4,2.63,3.24
+352,Electrical,Male,1,15#,7.4,20.9,3.39,4.12
+353,Electrical,Female ,2,15#,7.4,20.8,3.18,3.91
+354,Electrical,Male,1,15#,7.4,20.2,2.93,3.57
+355,Electrical,Male,1,15#,7.4,20.9,2.83,3.45
+356,Electrical,Female ,2,15#,7.4,20.0,2.73,3.36
+357,Electrical,Male,1,15#,7.4,20.8,3.0,3.74
+358,Electrical,Male,1,15#,7.4,20.7,2.73,3.36
+359,Electrical,Male,1,15#,7.4,21.2,2.72,3.41
+360,Electrical,Male,1,15#,7.4,20.2,3.18,3.75
+361,Electrical,Male,1,15#,7.4,20.9,3.0,3.64
+362,Electrical,Male,1,15#,7.4,21.0,3.06,3.75
+363,Electrical,Male,1,15#,7.4,20.0,3.04,3.66
+364,Electrical,Female ,2,16#,8.1,20.6,2.87,3.43
+365,Electrical,Male,1,16#,8.1,21.4,2.76,3.4
+366,Electrical,Male,1,16#,8.1,20.6,3.02,3.73
+367,Electrical,Male,1,16#,8.1,20.3,2.74,3.36
+368,Electrical,Male,1,16#,8.1,20.8,3.12,3.83
+369,Electrical,Male,1,16#,8.1,20.3,3.1,3.73
+370,Electrical,Male,1,16#,8.1,20.8,2.97,3.6
+371,Electrical,Male,1,16#,8.1,20.4,2.9,3.53
+372,Electrical,Male,1,16#,8.1,20.5,3.0,3.62
+373,Electrical,Male,1,16#,8.1,20.8,3.59,4.41
+374,Electrical,Female ,2,16#,8.1,21.3,2.85,3.5
+375,Electrical,Male,1,16#,8.1,20.8,2.59,3.14
+376,Electrical,Male,1,16#,8.1,21.5,3.25,4.01
+377,Electrical,Female ,2,16#,8.1,19.3,3.07,3.68
+378,Electrical,Male,1,16#,8.1,20.2,2.7,3.37
+379,Electrical,Male,1,16#,8.1,20.6,3.48,4.18
+380,Electrical,Male,1,16#,8.1,20.0,3.0,3.67
+381,Electrical,Male,1,16#,8.1,19.7,2.98,3.6
+382,Electrical,Male,1,16#,8.1,20.9,2.71,3.34
+383,Electrical,Male,1,16#,8.1,20.9,2.67,3.26
+384,Electrical,Female ,2,16#,8.1,20.7,3.11,3.79
+385,Electrical,Male,1,16#,8.1,20.7,2.9,3.42
+386,Electrical,Male,1,16#,8.1,20.0,2.71,3.27
+387,Electrical,Female ,2,16#,8.1,20.2,3.02,3.69
